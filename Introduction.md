@@ -9,6 +9,3 @@ As a child I made the choice to keep my faith but leave my church. After getting
 
 ## Open Faith
 I believe faith is not something that should be owned by any institutions. God's love lives in us all and belongs to us all and it is something I hope we all get to experience some time in our life. So I decided to upload the essence of my faith, in my words, licensed under the [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/).
-
-## Share Faith
-If you ever feel your Church has corrupted your faith, like I have felt, please take the time to sit down and think about what it is about your Church that makes you doubt your faith and remind yourself _"God loves us all"_ and remember _"God created us in his likeness: caring and with the power to change lives"_ and then forget about what anyone has ever preached to you and ask yourself _"What would He actually want us to believe?"_ and please share your answer, here or anywhere.
